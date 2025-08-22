@@ -21,6 +21,7 @@ const nativeModules = [
 	"assert/strict",
 	"async_hooks",
 	"buffer",
+	"crypto",
 	"diagnostics_channel",
 	"dns",
 	"dns/promises",
@@ -43,7 +44,7 @@ const nativeModules = [
 ];
 
 // Modules implemented via a mix of workerd APIs and polyfills.
-const hybridModules = ["console", "crypto", "module", "process", "tls", "util"];
+const hybridModules = ["console", "module", "process", "tls", "util"];
 
 /**
  * Creates the Cloudflare preset for the given compatibility date and compatibility flags
